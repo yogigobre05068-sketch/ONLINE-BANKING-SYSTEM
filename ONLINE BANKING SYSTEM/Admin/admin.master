@@ -1,0 +1,150 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="admin.master.cs" Inherits="Admin_admin" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .style1
+        {
+            width: 1200px;
+            border: 1px solid #0000FF;
+        }
+        .style2
+        {
+            width: 1200px;
+        }
+        .style3
+        {
+            text-align: center;
+            text-decoration: underline;
+            color: #000000;
+            background-color: #FFFFFF;
+            font-weight: normal;
+        }
+        .style4
+        {
+            color: #FF0000;
+        }
+    </style>
+</head>
+<body><center>
+    <form id="form1" runat="server">
+    
+    <table cellpadding="0" cellspacing="1" class="style1">
+        <tr>
+            <td style="background-color: #FFFFFF">
+                <table class="style2">
+                    <tr>
+                        <td height="200" width="200">
+                            <asp:Image ID="Image1" runat="server" Height="200px" 
+                                ImageUrl="~/bank/h.gif" Width="200px" />
+                        </td>
+                        <td height="200" style="background-color: #FF66FF" width="800">
+                            <h1 class="style3">
+                                <em><strong>Online Banking</strong></em></h1>
+                        </td>
+                        <td height="200" width="200">
+                            <asp:Image ID="Image2" runat="server" Height="200px" 
+                                ImageUrl="~/bank/b.gif" Width="200px" />
+                        </td>
+                    </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" class="style2">
+                    <tr>
+                        <td height="30" width="1200" style="font-family: 'Arial Black'">
+                           <marquee style="font-family: 'Book Antiqua'; font-weight: 700; color: #000000; background-color: #00FFCC;">Welcome to Online Banking (E-Banking) Admin Page</marquee></td>
+                    </tr>
+                    <tr>
+                        <td height="30" width="1200">
+                            <asp:Menu ID="Menu1" runat="server" BackColor="#FFFBD6" 
+                                DynamicHorizontalOffset="2" Font-Names="Verdana" Font-Size="0.8em" 
+                                ForeColor="#990000" Orientation="Horizontal" StaticSubMenuIndent="10px" 
+                                style="font-size: large; font-weight: 700">
+                                <DynamicHoverStyle BackColor="#990000" ForeColor="White" />
+                                <DynamicMenuItemStyle HorizontalPadding="5px" VerticalPadding="2px" />
+                                <DynamicMenuStyle BackColor="#FFFBD6" />
+                                <DynamicSelectedStyle BackColor="#FFCC66" />
+                                <Items>
+                                    <asp:MenuItem Text="Home" Value="Home"></asp:MenuItem>
+                                    <asp:MenuItem Text="AdminLogin" Value="AdminLogin" 
+                                        NavigateUrl="~/Admin/Adminlogin.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="Deposite" Value="Deposite" 
+                                        NavigateUrl="~/Admin/deposite.aspx">
+                                        <asp:MenuItem NavigateUrl="~/Admin/depositedetails.aspx" 
+                                            Text="Deposite Details" Value="Deposite Details"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                    <asp:MenuItem Text="WithDrrawn" Value="WithDrrawn" 
+                                        NavigateUrl="~/Admin/withdrawn.aspx">
+                                        <asp:MenuItem NavigateUrl="~/Admin/withdrawndetails.aspx" 
+                                            Text="WithDrawn Details" Value="WithDrawn Details"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                    <asp:MenuItem Text="View Created Account" Value="View Created Account" 
+                                        NavigateUrl="~/Admin/Viewcreatedaccountdetails.aspx">
+                                    </asp:MenuItem>
+                                    <asp:MenuItem Text="Fund Transfer" Value="Fund Transfer" 
+                                        NavigateUrl="~/Admin/Fundtransfer.aspx">
+                                        <asp:MenuItem NavigateUrl="~/Admin/viewfundtransfer.aspx" 
+                                            Text="ViewFundTransfer" Value="ViewFundTransfer"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                    <asp:MenuItem Text="Request" Value="Request" NavigateUrl="~/Admin/Request.aspx">
+                                        <asp:MenuItem Text="CheckBook Request" Value="CheckBook Request" 
+                                            NavigateUrl="~/Admin/Request.aspx"></asp:MenuItem>
+                                        <asp:MenuItem Text="ATM Card Request" Value="ATM Card Request" 
+                                            NavigateUrl="~/Admin/Request.aspx"></asp:MenuItem>
+                                    </asp:MenuItem>
+                                    <asp:MenuItem Text="NEFT" Value="NEFT" NavigateUrl="~/Admin/rtgsneft.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="RTGS" Value="RTGS" NavigateUrl="~/Admin/rtgsneft.aspx"></asp:MenuItem>
+                                    <asp:MenuItem Text="Logout" Value="Logout" NavigateUrl="~/Admin/Adminhome.aspx"></asp:MenuItem>
+                                </Items>
+                                <StaticHoverStyle BackColor="#990000" ForeColor="White" />
+                                <StaticMenuItemStyle HorizontalPadding="5px" VerticalPadding="2px" />
+                                <StaticSelectedStyle BackColor="#FFCC66" />
+                            </asp:Menu>
+                        </td>
+                    </tr>
+                </table>
+                <table cellpadding="0" cellspacing="0" class="style2">
+                    <tr>
+                        <td height="600" width="600">
+                            <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>&nbsp;</td>
+                        <td height="600" width="600">
+                            <asp:Image ID="Image5" runat="server" Height="600px" 
+                                ImageUrl="~/bank/pixiz-04-04-2020-18-00-01.gif" Width="600px" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td height="200" width="600">
+                            <asp:Image ID="Image3" runat="server" Height="300px" 
+                                ImageUrl="~/Images/download.jpg" Width="600px" />
+                        </td>
+                        <td height="200" width="600">
+                            <asp:Image ID="Image4" runat="server" Height="300px" 
+                                ImageUrl="~/Images/company-gif-4.gif" Width="600px" />
+                        </td>
+                    </tr>
+                </table>
+                <table class="style2">
+                    <tr>
+                        <td class="style4" height="30" 
+                            style="text-align: center; text-decoration: underline; background-color: #00FFFF" 
+                            width="1200">
+                            <strong>copyrights@2024</strong></td>
+                    </tr>
+                </table>
+                <br />
+                <br />
+            </td>
+        </tr>
+    </table>
+    
+    </form></center>
+</body>
+</html>
